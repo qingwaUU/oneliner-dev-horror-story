@@ -10,7 +10,9 @@ An entry for [The One-Sentence Dev Horror Story](https://make.fun/bounty/u-pad12
 
 > At 9 a.m. I pushed our cloud API key to a public repo, and by 9:04 a bot had spun up $40,000 of crypto miners that nobody could switch off.
 
-139 characters, one sentence.
+139 characters, one sentence. Verified against the gate locally: `python3 main.py`
+writes exactly this text to `/output/entry.txt` (see "Local test" in
+design-spec.md).
 
 ## Why it wins
 

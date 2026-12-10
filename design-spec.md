@@ -107,3 +107,9 @@ which is more memorable than a third-person report.
   sentence by any ordinary reading, and the gate only checks length
   and non-whitespace).
 - `main.py` writes it deterministically to `/output/entry.txt`.
+
+## Local test (2026-12-10)
+
+Ran `python3 main.py` in the repo dir: `/output/entry.txt` held exactly
+the entry sentence, 139 characters, valid UTF-8, one sentence — gate
+passed.
